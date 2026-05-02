@@ -1,16 +1,26 @@
-# tic_tac_toe
+# Tic Tac Toe Game 🎮
 
-A new Flutter project.
+A simple Tic Tac Toe game developed using Flutter. This project demonstrates basic game logic, UI design, and user interaction.
 
-## Getting Started
+## 🚀 Features
+- Two-player gameplay
+- Interactive user interface
+- Win detection system
+- Reset game functionality
 
-This project is a starting point for a Flutter application.
+## 🛠️ Technologies Used
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## ▶️ How to Run
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 📌 Future Improvements
+- Add AI opponent
+- Improve UI design
+- Add score tracking
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 👨‍💻 Author
+Mohammed Shan P A
